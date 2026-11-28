@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+<head>
+<meta charset = 'utf-8'>
+<title>π的三亿位查询</title>
+<style>
+pre.type {color: #333333;
+        font-size: 17px;
+        line-height: 1.8;
+}
+h1.type {color: #1A1A1A;
+         font-size: 30px;
+         line-height: 1.4;
+         text-align: justify;
+         width:auto;
+         height:50px;
+         box-sizing: border-box;
+         background-color:#B0A9A080;
+}
+input.type {width: 260px;
+            padding: 10px;
+            font-size: 10px;
+            border: 2px solid #333333;
+            border-radius: 6px;
+ }
+body { font-family: "Optima", "Candara", "PingFang SC", Serif;
+       font-style: normal;
+}
+.pi_display { width: 450px;
+             height: auto;
+             border-left: 2px solid #333333;
+             border-top: 2px solid #333;
+             border-bottom: 2px solid #333;
+             border-top-left-radius: 8px;
+             padding: 10px;
+             margin-left: 10px;
+             margin-top: 50px;
+             background-color: white;
+             text-decoration: underline;
+             text-decoration-style: dashed;
+             text-decoration-color: #333;
+             font-size: 17px;
+             line-height: 1.7;
+}
+.pi_display:empty { display: none
+}
+mark { background-color: #DCDCDC;
+       padding: 5px;
+       border-radius: 8px;
+       text-decoration: underline;
+       text-decoration-style: double;
+       text-decoration-color: #333333;
+}
+.pi_title { color: #333333;
+            font-size: 24px;
+           letter-spacing: 2px;
+            margin-top: 1px;
+            border-bottom:2px solid #333333;
+            font-style: italic;
+}
+h2.type {color: #1A1A1A;
+         font-size: 30px;
+         line-height: 1.4;
+         text-align: justify;
+         height: 50px;
+         width: auto;
+         background-color:#B0A9A080;
+         box-sizing: border-box;
+}
+.pi_title2{color: #333333;
+           font-size: 17px;
+           text-align: justify;
+           height: 50px;
+           width: auto;
+           background-color:#B0A9A080;
+           box-sizing: border-box;
+}
+
+</style>
+</head>
+<body>
+<h1 class = "type">pi的查询</h1>
+<p class = "pi_title">Pi Search</p>
+<blockquote><i>“每个人心里都有一串数字，现在，它可能藏在 π 里”</i></blockquote>
+<pre class = "type">
+这是一个专门在圆周率里“找数字”的小工具。
+
+你输入任意一段数字——生日、电话号码、随便什么——它会去 π 的小数点后搜索，告诉你：
+
+- 这段数字一共出现了几次；
+- 每一次出现的位置，精确到小数点后第几位(最多精确到小数点后三亿位)。
+
+它适合拿来玩，也适合验证一点小小的好奇心：你那串数字，到底藏在 π 的哪一段里。
+
+速度上，它已经能在大位数 π 中快速定位结果，比你手动翻要省事得多。
+</pre>
+<form method = "post"><input class = "type" type = "text" name = "user_enter" placeholder = "请输入您想查询pi的值:" id = "here">
+<label for = "here">点击这里发现π的奥秘</label>
+<button type = "submit">Search</button>
+</form>
+<h2 class = "type">查询具体数字在π中的结果</h2>
+<p class = "pi_title">Search a Number in Pi</p>
+<div class = 'pi_display'><!--zwf--></div>
+<p class = "pi_title2">Author:D&me</p>
+</body>
+</html>
+
